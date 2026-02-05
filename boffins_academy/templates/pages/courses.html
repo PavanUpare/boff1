@@ -1,0 +1,655 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+<section class="pt-20 pb-12 text-center">
+  <!-- INDUSTRY READY BADGE -->
+  <div class="flex justify-center">
+    <span
+      class="inline-flex items-center gap-2
+             bg-[#5B9BD5]
+             text-white
+             px-5 py-2
+             rounded-xl
+             text-xs
+             font-medium
+             tracking-wide">
+
+      <!-- ICON -->
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <circle cx="9" cy="8" r="3" stroke="white" stroke-width="2"/>
+        <path d="M3 19C3 15.6863 5.68629 13 9 13
+                 C12.3137 13 15 15.6863 15 19"
+              stroke="white" stroke-width="2"
+              stroke-linecap="round"/>
+        <path d="M17 7L18 9L20 10L18 11L17 13
+                 L16 11L14 10L16 9L17 7Z"
+              stroke="white" stroke-width="2"
+              stroke-linejoin="round"/>
+      </svg>
+
+      INDUSTRY-READY PROGRAM
+    </span>
+  </div>
+
+  <h1 class="mt-6 text-4xl md:text-5xl font-extrabold">
+    Master In-Demand <span class="text-green-500 underline">Tech Skills</span>
+  </h1>
+
+  <p class="mt-4 max-w-2xl mx-auto text-slate-500">
+    Comprehensive programs designed by industry experts. Learn by building real projects, get certified, and launch your tech career in months.
+  </p>
+</section>
+
+<!-- ================= COURSE CARD ================= -->
+<section class="max-w-7xl mx-auto px-6">
+  <div class="grid md:grid-cols-3 gap-8 bg-white rounded-2xl border p-10">
+
+        <!-- LEFT -->
+    <div class="md:col-span-2">
+
+      <!-- ICON + TITLE -->
+      <div class="flex flex-col items-center text-center">
+
+        <!-- ICON WITH GLOW -->
+        <div class="relative mb-4">
+          <div class="absolute inset-0 bg-[#7C73E6] blur-xl opacity-50 rounded-2xl"></div>
+          <div class="relative w-20 h-20 bg-[#7C73E6] rounded-2xl flex items-center justify-center">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                 xmlns="http://www.w3.org/2000/svg">
+              <path d="M35 8.33C35 11.09 28.28 13.33 20 13.33
+                       C11.72 13.33 5 11.09 5 8.33
+                       C5 5.57 11.72 3.33 20 3.33
+                       C28.28 3.33 35 5.57 35 8.33Z"
+                    stroke="white" stroke-width="2"/>
+              <path d="M5 8.33V31.67C5 34.06 11.72 36.67 20 36.67
+                       C28.28 36.67 35 34.06 35 31.67V8.33"
+                    stroke="white" stroke-width="2"/>
+              <path d="M5 20C5 22.39 11.72 25 20 25
+                       C28.28 25 35 22.39 35 20"
+                    stroke="white" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+
+        <h2 class="text-2xl font-bold">Data Science & AI</h2>
+        <p class="text-indigo-500">Transform Data Into Intelligence</p>
+
+        <p class="mt-4 text-slate-600 max-w-xl">
+          Master the complete data science pipeline—from data collection and
+          cleaning to building production-ready machine learning models and
+          deploying AI systems.
+        </p>
+      </div>
+
+      <!-- COURSE CURRICULUM -->
+      <div class="flex items-center gap-2 mt-10 mb-4">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18.667 7.00008L23.3337 23.3334M14.0003 7.00008V23.3334M9.33366 9.33341V23.3334M4.66699 4.66675V23.3334" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <h3 class="font-semibold text-lg">Course Curriculum</h3>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <!-- Repeat this block -->
+        <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <p class="font-medium text-sm">Python Programming Fundamentals</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+        <!-- duplicate 5 more times -->
+         <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <p class="font-medium text-sm">Data Collection & Preprocessing</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+        <!-- 3rd -->
+         <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <p class="font-medium text-sm">Exploratory Data Analysis (EDA)</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+        <!-- 4th -->
+         <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <p class="font-medium text-sm">Machine Learning Foundations</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+        <!-- 5th -->
+         <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <p class="font-medium text-sm">Advanced ML & AI Systems</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+        <!-- 6th -->
+         <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+          <div>
+            <p class="font-medium text-sm">Model Deployment & Production</p>
+            <p class="text-xs text-slate-400">3 weeks</p>
+          </div>
+        </div>
+      </div>
+
+      <br>
+      <br>
+
+      
+      <!-- Data analytics course start -->
+
+      <!-- ICON WITH GLOW -->
+<div class="flex flex-col items-center text-center">
+
+  <div class="relative mb-4">
+    <div class="absolute inset-0 bg-[#7C73E6] blur-xl opacity-50 rounded-2xl"></div>
+    <div class="relative w-20 h-20 bg-[#7C73E6] rounded-2xl flex items-center justify-center">
+      <!-- DATABASE ICON -->
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+           xmlns="http://www.w3.org/2000/svg">
+        <path d="M35 8.33C35 11.09 28.28 13.33 20 13.33
+                 C11.72 13.33 5 11.09 5 8.33
+                 C5 5.57 11.72 3.33 20 3.33
+                 C28.28 3.33 35 5.57 35 8.33Z"
+              stroke="white" stroke-width="2"/>
+        <path d="M5 8.33V31.67C5 34.06 11.72 36.67 20 36.67
+                 C28.28 36.67 35 34.06 35 31.67V8.33"
+              stroke="white" stroke-width="2"/>
+        <path d="M5 20C5 22.39 11.72 25 20 25
+                 C28.28 25 35 22.39 35 20"
+              stroke="white" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- TITLE -->
+  <h2 class="text-2xl font-bold">
+    Data Analytics
+  </h2>
+
+  <!-- TAGLINE -->
+  <p class="text-indigo-500">
+    Turn Data Into Actionable Insights
+  </p>
+
+  <!-- DESCRIPTION -->
+  <p class="mt-4 text-slate-600 max-w-xl">
+    Learn how to collect, clean, analyze, and visualize data to uncover trends,
+    generate insights, and support data-driven business decisions using
+    modern analytics tools.
+  </p>
+
+</div>
+
+
+<!-- COURSE CURRICULUM -->
+<div class="flex items-center gap-2 mt-10 mb-4 justify-center">
+  <svg width="28" height="28" viewBox="0 0 28 28" fill="none"
+       xmlns="http://www.w3.org/2000/svg">
+    <path d="M18.667 7.00008L23.3337 23.3334M14.0003 7.00008V23.3334M9.33366 9.33341V23.3334M4.66699 4.66675V23.3334"
+          stroke="#6C5CE7" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <h3 class="font-semibold text-lg">Course Curriculum</h3>
+</div>
+
+<div class="grid grid-cols-2 gap-4 max-w-3xl mx-auto">
+
+  <!-- ITEM 1 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">Excel & Data Fundamentals</p>
+      <p class="text-xs text-slate-400">2 weeks</p>
+    </div>
+  </div>
+
+  <!-- ITEM 2 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">SQL for Data Analysis</p>
+      <p class="text-xs text-slate-400">3 weeks</p>
+    </div>
+  </div>
+
+  <!-- ITEM 3 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">Python for Data Analysis</p>
+      <p class="text-xs text-slate-400">3 weeks</p>
+    </div>
+  </div>
+
+  <!-- ITEM 4 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">Data Visualization (Power BI / Tableau)</p>
+      <p class="text-xs text-slate-400">2 weeks</p>
+    </div>
+  </div>
+
+  <!-- ITEM 5 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">Business Analytics & Case Studies</p>
+      <p class="text-xs text-slate-400">2 weeks</p>
+    </div>
+  </div>
+
+  <!-- ITEM 6 -->
+  <div class="border border-[#7C73E6] rounded-xl p-4 flex gap-3">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+         xmlns="http://www.w3.org/2000/svg">
+      <path d="M9 12L11 14L15 10M22 12C22 17.5228 17.5228 22 12 22
+               C6.47715 22 2 17.5228 2 12
+               C2 6.47715 6.47715 2 12 2
+               C17.5228 2 22 6.47715 22 12Z"
+            stroke="#6C5CE7" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div>
+      <p class="font-medium text-sm">Capstone Analytics Project</p>
+      <p class="text-xs text-slate-400">2 weeks</p>
+    </div>
+  </div>
+
+</div>
+<!-- Data analytics course end -->
+      
+
+      <!-- TECHNOLOGIES -->
+      <div class="flex items-center gap-2 mt-10 mb-4">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M19.8337 12.8333L14.0003 7L8.16699 12.8333M19.8337 21L14.0003 15.1667L8.16699 21" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <h3 class="font-semibold text-lg">Technologies You'll Master</h3>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">Python</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">SQL</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">TensorFlow</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">AWS SageMaker</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">Python</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">SQL</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">TensorFlow</span>
+        <span class="border border-[#7C73E6] text-[#7C73E6] px-4 py-1 rounded-lg text-sm">AWS SageMaker</span>
+      </div>
+
+      <!-- PORTFOLIO -->
+      <div class="flex items-center gap-2 mt-10 mb-4">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13.9997 25.6668C20.443 25.6668 25.6663 20.4435 25.6663 14.0002C25.6663 7.55684 20.443 2.3335 13.9997 2.3335C7.55635 2.3335 2.33301 7.55684 2.33301 14.0002C2.33301 20.4435 7.55635 25.6668 13.9997 25.6668Z" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13.9997 21.0002C17.8657 21.0002 20.9997 17.8662 20.9997 14.0002C20.9997 10.1342 17.8657 7.00016 13.9997 7.00016C10.1337 7.00016 6.99967 10.1342 6.99967 14.0002C6.99967 17.8662 10.1337 21.0002 13.9997 21.0002Z" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13.9997 16.3335C15.2883 16.3335 16.333 15.2888 16.333 14.0002C16.333 12.7115 15.2883 11.6668 13.9997 11.6668C12.711 11.6668 11.6663 12.7115 11.6663 14.0002C11.6663 15.2888 12.711 16.3335 13.9997 16.3335Z" stroke="#6C5CE7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <h3 class="font-semibold text-lg">Portfolio Projects</h3>
+      </div>
+
+      <ul class="grid grid-cols-2 gap-2 text-sm text-slate-600 list-disc list-inside">
+        
+        <li class="flex items-center gap-2">
+  <svg width="6" height="6" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="3" cy="3" r="3" fill="#6C5CE7"/>
+</svg>
+
+  <span>Customer Churn Prediction Model</span>
+</li>
+        <li class="flex items-center gap-2">
+  <svg width="6" height="6" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="3" cy="3" r="3" fill="#6C5CE7"/>
+</svg>
+  <span>Image Classification System</span>
+</li>
+
+<li class="flex items-center gap-2">
+  <svg width="6" height="6" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="3" cy="3" r="3" fill="#6C5CE7"/>
+</svg>
+  <span>Sentiment Analysis Engine</span>
+</li>
+
+<li class="flex items-center gap-2">
+  <svg width="6" height="6" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="3" cy="3" r="3" fill="#6C5CE7"/>
+</svg>
+
+  <span>Recommendation System</span>
+</li>
+
+      </ul>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="bg-slate-50 rounded-xl p-6 flex flex-col gap-4">
+
+      <div class="bg-white rounded-lg p-4">
+        <div class="flex items-center gap-2 text-[#7C73E6] font-bold">
+          <span>₹</span><span>6-15 LPA</span>
+        </div>
+        <p class="text-xs text-slate-400">Average salary for freshers to 2 years exp.</p>
+      </div>
+
+      <div class="bg-blue-500 text-white rounded-lg p-4">
+        <div class="flex items-center gap-2 font-semibold">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+               xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="5" width="18" height="16" rx="2"
+                  stroke="white" stroke-width="2"/>
+            <path d="M8 3V7M16 3V7M3 11H21"
+                  stroke="white" stroke-width="2"/>
+          </svg>
+          Feb 15, 2025
+        </div>
+        <p class="text-xs">Next batch in Feb 2026</p>
+      </div>
+
+      <div class="bg-white rounded-lg p-4">
+        <div class="flex gap-2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12.8975 10.7416L14.16 17.8466C14.1741 17.9303 14.1624 18.0163 14.1264 18.0931C14.0903 18.1699 14.0317 18.2339 13.9583 18.2765C13.8849 18.319 13.8002 18.3382 13.7157 18.3314C13.6311 18.3246 13.5506 18.2921 13.485 18.2383L10.5017 15.9991C10.3576 15.8915 10.1827 15.8334 10.0029 15.8334C9.82314 15.8334 9.64819 15.8915 9.50417 15.9991L6.51583 18.2375C6.45027 18.2912 6.36989 18.3236 6.28541 18.3304C6.20094 18.3372 6.11639 18.3181 6.04305 18.2757C5.96971 18.2332 5.91106 18.1694 5.87493 18.0927C5.8388 18.0161 5.82691 17.9302 5.84083 17.8466L7.1025 10.7416M15 6.66663C15 9.42805 12.7614 11.6666 10 11.6666C7.23858 11.6666 5 9.42805 5 6.66663C5 3.9052 7.23858 1.66663 10 1.66663C12.7614 1.66663 15 3.9052 15 6.66663Z" stroke="#6C5CE7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+
+          <div>
+            <p class="font-medium text-indigo-600">Certificate Included</p>
+            <p class="text-xs text-slate-500">Industry-Recognized Data Science Certificate</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="font-medium text-indigo-600">Career Opportunities</p>
+      <ul class="text-sm text-slate-600 space-y-1">
+      
+        <li class="flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.3337 16.6666V3.33329C13.3337 2.89127 13.1581 2.46734 12.8455 2.15478C12.5329 1.84222 12.109 1.66663 11.667 1.66663H8.33366C7.89163 1.66663 7.46771 1.84222 7.15515 2.15478C6.84259 2.46734 6.66699 2.89127 6.66699 3.33329V16.6666M3.33366 4.99996H16.667C17.5875 4.99996 18.3337 5.74615 18.3337 6.66663V15C18.3337 15.9204 17.5875 16.6666 16.667 16.6666H3.33366C2.41318 16.6666 1.66699 15.9204 1.66699 15V6.66663C1.66699 5.74615 2.41318 4.99996 3.33366 4.99996Z" stroke="#6C5CE7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+ <span>Data Scientist</span>
+        </li>
+        <li class="flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.3337 16.6666V3.33329C13.3337 2.89127 13.1581 2.46734 12.8455 2.15478C12.5329 1.84222 12.109 1.66663 11.667 1.66663H8.33366C7.89163 1.66663 7.46771 1.84222 7.15515 2.15478C6.84259 2.46734 6.66699 2.89127 6.66699 3.33329V16.6666M3.33366 4.99996H16.667C17.5875 4.99996 18.3337 5.74615 18.3337 6.66663V15C18.3337 15.9204 17.5875 16.6666 16.667 16.6666H3.33366C2.41318 16.6666 1.66699 15.9204 1.66699 15V6.66663C1.66699 5.74615 2.41318 4.99996 3.33366 4.99996Z" stroke="#6C5CE7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+ <span>ML Engineer</span>
+        </li>
+
+        <li class="flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.3337 16.6666V3.33329C13.3337 2.89127 13.1581 2.46734 12.8455 2.15478C12.5329 1.84222 12.109 1.66663 11.667 1.66663H8.33366C7.89163 1.66663 7.46771 1.84222 7.15515 2.15478C6.84259 2.46734 6.66699 2.89127 6.66699 3.33329V16.6666M3.33366 4.99996H16.667C17.5875 4.99996 18.3337 5.74615 18.3337 6.66663V15C18.3337 15.9204 17.5875 16.6666 16.667 16.6666H3.33366C2.41318 16.6666 1.66699 15.9204 1.66699 15V6.66663C1.66699 5.74615 2.41318 4.99996 3.33366 4.99996Z" stroke="#6C5CE7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+ <span>Data Analyst</span>
+        </li>
+
+        <li class="flex items-center gap-2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.3337 16.6666V3.33329C13.3337 2.89127 13.1581 2.46734 12.8455 2.15478C12.5329 1.84222 12.109 1.66663 11.667 1.66663H8.33366C7.89163 1.66663 7.46771 1.84222 7.15515 2.15478C6.84259 2.46734 6.66699 2.89127 6.66699 3.33329V16.6666M3.33366 4.99996H16.667C17.5875 4.99996 18.3337 5.74615 18.3337 6.66663V15C18.3337 15.9204 17.5875 16.6666 16.667 16.6666H3.33366C2.41318 16.6666 1.66699 15.9204 1.66699 15V6.66663C1.66699 5.74615 2.41318 4.99996 3.33366 4.99996Z" stroke="#6C5CE7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+ <span>AI Specialist</span>
+        </li>
+
+      </ul>
+
+      <button class="mt-auto bg-[#6A5AE0] hover:bg-[#5a4ed1]
+                     text-white py-3 rounded-xl font-medium
+                     shadow-lg shadow-[#6A5AE0]/40
+                     flex items-center justify-center gap-2">
+        Enroll Course Now →
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- ================= WHAT'S INCLUDED ================= -->
+<section class="relative bg-[#F4F2FF] overflow-hidden">
+
+  <!-- ================= TOP WAVE SLOT ================= -->
+  <div class="absolute top-0 left-0 w-full leading-none">
+  <svg
+    viewBox="0 0 1280 100"
+    preserveAspectRatio="none"
+    class="w-full h-[100px]"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M0 28.0627L71.4667 20.0697C141.867 12.0766 279.633 -4.7287 421.5 1.26608C563.367 7.26085 711.467 36.0557 853.333 40.0523C995.2 44.0488 1138.13 24.0662 1208.53 14.0749L1280 4.08359V100H0V28.0627Z"
+      fill="#F4F2FF"
+    />
+  </svg>
+</div>
+
+
+  <!-- ================= CONTENT ================= -->
+<div class="relative z-10 pt-[100px] pb-[100px] px-4">
+
+
+    <div class="max-w-7xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-slate-800 mb-16">
+      What's Included
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-14">
+
+      <!-- ITEM 1 -->
+      <div class="flex flex-col items-center">
+        <!-- ICON WITH GLOW -->
+        <div class="relative mb-6">
+          <div class="absolute inset-0 bg-[#7C73E6] blur-xl opacity-50 rounded-2xl"></div>
+          <div class="relative w-16 h-16 bg-[#7C73E6] rounded-2xl flex items-center justify-center">
+            <!-- BOOK ICON -->
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19.6667 11.6667V35M19.6667 11.6667C19.6667 9.89856 18.9643 8.20286 17.714 6.95262C16.4638 5.70238 14.7681 5 13 5H4.66667C4.22464 5 3.80072 5.17559 3.48816 5.48816C3.17559 5.80072 3 6.22464 3 6.66667V28.3333C3 28.7754 3.17559 29.1993 3.48816 29.5118C3.80072 29.8244 4.22464 30 4.66667 30H14.6667C15.9927 30 17.2645 30.5268 18.2022 31.4645C19.1399 32.4021 19.6667 33.6739 19.6667 35M19.6667 11.6667C19.6667 9.89856 20.369 8.20286 21.6193 6.95262C22.8695 5.70238 24.5652 5 26.3333 5H34.6667C35.1087 5 35.5326 5.17559 35.8452 5.48816C36.1577 5.80072 36.3333 6.22464 36.3333 6.66667V28.3333C36.3333 28.7754 36.1577 29.1993 35.8452 29.5118C35.5326 29.8244 35.1087 30 34.6667 30H24.6667C23.3406 30 22.0688 30.5268 21.1311 31.4645C20.1934 32.4021 19.6667 33.6739 19.6667 35" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+          </div>
+        </div>
+
+        <h3 class="text-lg font-semibold mb-2">
+          Live, Expert-Led Learning
+        </h3>
+        <p class="text-sm text-slate-500 max-w-xs">
+          Attend interactive classes with experienced instructors and real-time Q&amp;A.
+        </p>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="flex flex-col items-center">
+        <div class="relative mb-6">
+          <div class="absolute inset-0 bg-[#7C73E6] blur-xl opacity-50 rounded-2xl"></div>
+          <div class="relative w-16 h-16 bg-[#7C73E6] rounded-2xl flex items-center justify-center">
+            <!-- HANDS-ON ICON -->
+            <svg width="36" height="31" viewBox="0 0 36 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M30.0233 18.3565C32.6667 15.7132 34.3333 13.4998 34.3333 10.1665C34.3333 8.31184 33.7707 6.50081 32.7198 4.97261C31.6689 3.44441 30.1791 2.27093 28.4473 1.60717C26.7155 0.9434 24.8231 0.820574 23.02 1.25491C21.2169 1.68924 19.588 2.6603 18.3483 4.03983M30.0233 18.3565C29.6946 18.6853 29.3043 18.9461 28.8748 19.124C28.4453 19.3019 27.9849 19.3935 27.52 19.3935C27.0551 19.3935 26.5947 19.3019 26.1652 19.124C25.7357 18.9461 25.3454 18.6853 25.0167 18.3565C25.3726 18.6783 25.6593 19.0692 25.8595 19.5053C26.0597 19.9414 26.1692 20.4136 26.1812 20.8933C26.1933 21.373 26.1077 21.8501 25.9297 22.2957C25.7516 22.7413 25.4848 23.1461 25.1455 23.4854C24.8062 23.8247 24.4015 24.0914 23.9559 24.2695C23.5103 24.4475 23.0332 24.5331 22.5535 24.5211C22.0738 24.509 21.6015 24.3996 21.1654 24.1994C20.7293 23.9992 20.3385 23.7124 20.0167 23.3565C20.3457 23.6842 20.6068 24.0736 20.7853 24.5023C20.9637 24.931 21.0558 25.3907 21.0564 25.8551C21.0571 26.3195 20.9661 26.7794 20.7889 27.2086C20.6116 27.6378 20.3515 28.0279 20.0233 28.3565C19.7066 28.6733 19.3293 28.923 18.9139 29.0907C18.4986 29.2584 18.0536 29.3407 17.6058 29.3326C17.1579 29.3245 16.7162 29.2263 16.3072 29.0437C15.8981 28.861 15.5301 28.5979 15.225 28.2698L6 19.3332C3.5 16.8332 1 13.9998 1 10.1665C1.00037 8.31198 1.56324 6.50118 2.61426 4.97324C3.66529 3.4453 5.15505 2.27209 6.88679 1.60853C8.61854 0.944977 10.5108 0.822288 12.3138 1.25667C14.1167 1.69105 15.7455 2.66207 16.985 4.0415C17.1703 4.21373 17.414 4.30931 17.667 4.309C17.92 4.30869 18.1634 4.21251 18.3483 4.03983M30.0233 18.3565C30.6482 17.7314 30.9993 16.8837 30.9993 15.9998C30.9993 15.116 30.6482 14.2683 30.0233 13.6432L26.8883 10.5065C26.5153 10.1333 26.0725 9.83731 25.585 9.63534C25.0976 9.43338 24.5751 9.32943 24.0475 9.32943C23.5199 9.32943 22.9974 9.43338 22.51 9.63534C22.0225 9.83731 21.5797 10.1333 21.2067 10.5065L18.3567 13.3565C17.7316 13.9814 16.8839 14.3325 16 14.3325C15.1161 14.3325 14.2684 13.9814 13.6433 13.3565C13.0184 12.7314 12.6674 11.8837 12.6674 10.9998C12.6674 10.116 13.0184 9.26826 13.6433 8.64317L18.3483 4.03983" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+
+          </div>
+        </div>
+
+        <h3 class="text-lg font-semibold mb-2">
+          Hands-On Projects &amp; Certification
+        </h3>
+        <p class="text-sm text-slate-500 max-w-xs">
+          Build a strong portfolio through real-world projects and earn industry-recognized certifications.
+        </p>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="flex flex-col items-center">
+        <div class="relative mb-6">
+          <div class="absolute inset-0 bg-[#7C73E6] blur-xl opacity-50 rounded-2xl"></div>
+          <div class="relative w-16 h-16 bg-[#7C73E6] rounded-2xl flex items-center justify-center">
+            <!-- PLACEMENT ICON -->
+            <svg width="36" height="32" viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.6667 31C19.5076 31 21 29.5076 21 27.6667C21 25.8257 19.5076 24.3333 17.6667 24.3333C15.8257 24.3333 14.3333 25.8257 14.3333 27.6667C14.3333 29.5076 15.8257 31 17.6667 31Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M17.6667 7.66667C19.5076 7.66667 21 6.17428 21 4.33333C21 2.49238 19.5076 1 17.6667 1C15.8257 1 14.3333 2.49238 14.3333 4.33333C14.3333 6.17428 15.8257 7.66667 17.6667 7.66667Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24.3333 19.3333C26.1743 19.3333 27.6667 17.8409 27.6667 16C27.6667 14.1591 26.1743 12.6667 24.3333 12.6667C22.4924 12.6667 21 14.1591 21 16C21 17.8409 22.4924 19.3333 24.3333 19.3333Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M31 31C32.8409 31 34.3333 29.5076 34.3333 27.6667C34.3333 25.8257 32.8409 24.3333 31 24.3333C29.1591 24.3333 27.6667 25.8257 27.6667 27.6667C27.6667 29.5076 29.1591 31 31 31Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4.33333 31C6.17428 31 7.66667 29.5076 7.66667 27.6667C7.66667 25.8257 6.17428 24.3333 4.33333 24.3333C2.49238 24.3333 1 25.8257 1 27.6667C1 29.5076 2.49238 31 4.33333 31Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 19.3333C12.8409 19.3333 14.3333 17.8409 14.3333 16C14.3333 14.1591 12.8409 12.6667 11 12.6667C9.15905 12.6667 7.66667 14.1591 7.66667 16C7.66667 17.8409 9.15905 19.3333 11 19.3333Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <h3 class="text-lg font-semibold mb-2">
+          Placement &amp; Career Assistance
+        </h3>
+        <p class="text-sm text-slate-500 max-w-xs">
+          Get comprehensive support including resume building, mock interviews, and job referrals.
+        </p>
+      </div>
+</div>
+
+    </div>
+
+  </div>
+
+  <!-- ================= BOTTOM WAVE SLOT ================= -->
+<div class="absolute bottom-0 left-0 w-full leading-none">
+  <svg
+    viewBox="0 0 1280 100"
+    preserveAspectRatio="none"
+    class="w-full h-[100px]"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M1280 72.4955L1208.53 80.5506C1138.13 88.6056 995.2 104.716 853.333 98.6744C711.467 92.6332 568.533 64.4405 426.667 60.4129C284.8 56.3854 141.867 76.523 71.4666 86.5919L0 96.6607V0H1280V72.4955Z"
+      fill="#F4F2FF"
+    />
+  </svg>
+</div>
+
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+<section class="relative overflow-hidden bg-white py-20 md:py-24">
+   <!-- TOP LIGHT WAVE -->
+  <!-- TOP WAVE (MATCHING SHAPE – FLIPPED) -->
+<div class="absolute top-0 left-0 w-full overflow-hidden leading-none">
+  <svg width="1280" height="100" viewBox="0 0 1280 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M1280 72.4955L1208.53 80.5506C1138.13 88.6056 995.2 104.716 853.333 98.6744C711.467 92.6332 568.533 64.4405 426.667 60.4129C284.8 56.3854 141.867 76.523 71.4666 86.5919L-0.00012207 96.6607V0H71.4666C141.867 0 284.8 0 426.667 0C568.533 0 711.467 0 853.333 0C995.2 0 1138.13 0 1208.53 0H1280V72.4955Z" fill="#F4F2FF"/>
+</svg>
+
+</div>
+
+  <!-- GRID BACKGROUND -->
+  <div class="absolute inset-0 pointer-events-none" style="background-image:
+        linear-gradient(to right, rgba(0,0,0,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0,0,0,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    ">
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative max-w-4xl mx-auto text-center px-6">
+    <h2 class="text-2xl md:text-3xl font-semibold text-slate-800">
+      Can’t Decide Which Course?
+    </h2>
+
+    <p class="mt-3 text-sm text-slate-500">
+      Book a free counseling session. We'll help you choose based on your goals.
+    </p>
+
+    <a href="/contact">
+    <button
+      class="mt-8 inline-flex items-center gap-2
+             bg-[#6A5AE0] hover:bg-[#5a4ed1]
+             text-white text-sm font-medium
+             px-6 py-3 rounded-lg
+             shadow-lg shadow-[#6A5AE0]/40">
+
+      Get Free Career Guidance
+      <svg width="16" height="16" viewBox="0 0 24 24"
+           xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 12H19M13 6L19 12L13 18"
+              stroke="white" stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </a>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,77 @@
+<section class="py-16 md:py-16 bg-white relative overflow-hidden">
+  <!-- Background Grid Pattern -->
+  <div class="absolute inset-0 opacity-5">
+    <div class="absolute inset-0" style="background-image: linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px); background-size: 50px 50px;"></div>
+  </div>
+
+  <div class="container-custom relative z-10">
+    <div class="text-center max-w-4xl mx-auto">
+      <!-- Icon -->
+      <div class="flex justify-center mb-8">
+        <div class="icon-glow">
+          <img src="/static/icons/sparkle-large.svg" alt="" class="w-12 h-12" />
+        </div>
+      </div>
+
+      <!-- Heading -->
+      <h2 class="text-3xl md:text-heading-2 font-semibold text-text-dark mb-6">
+        Ready to Transform Your Career?
+      </h2>
+
+      <!-- Description -->
+      <p class="text-body-lg text-text-secondary mb-10 max-w-3xl mx-auto">
+        Book a free career counseling session with our experts. We'll help you choose the right path based on your background, goals, and aspirations.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/counselling" class="btn-primary">
+          Get Free Career Guidance
+        </a>
+        <a href="/courses" class="btn-outline">
+          Browse All Courses
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+
+
+  @media (max-width: 639px) {
+
+    .btn-primary:active,
+  .btn-outline:active {
+    transform: scale(0.97);
+  }
+  /* CTA row */
+  .flex.flex-col.sm\:flex-row {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+  }
+
+  /* Primary button */
+  .flex.flex-col.sm\:flex-row .btn-primary {
+    padding: 0 16px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 14px;
+    white-space: nowrap;
+    flex: 1.2; /* slightly wider */
+  }
+
+  /* Secondary button */
+  .flex.flex-col.sm\:flex-row .btn-outline {
+    padding: 0 14px;
+    height: 44px;
+    font-size: 14px;
+    border-radius: 14px;
+    white-space: nowrap;
+    flex: 0.9;
+  }
+}
+
+</style>

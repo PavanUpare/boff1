@@ -1,0 +1,255 @@
+<section class="
+  relative bg-gradient-primary
+pt-24 pb-[90px]        <!-- MOBILE breathing room -->
+md:pt-38 md:pb-64
+   <!-- DESKTOP untouched -->
+  overflow-hidden
+">
+  <!-- Background Decorative Elements -->
+  <div class="absolute inset-0 opacity-30 pointer-events-none">
+    <img src="/static/images/decoration-star-1.svg" alt="" class="absolute top-20 left-10 w-8 h-8 md:w-12 md:h-12 animate-pulse" />
+    <img src="/static/images/decoration-star-2.svg" alt="" class="absolute top-40 right-20 w-10 h-10 md:w-16 md:h-16 animate-pulse" style="animation-delay: 0.5s;" />
+    <img src="/static/images/decoration-star-3.svg" alt="" class="absolute bottom-32 right-10 w-12 h-12 md:w-20 md:h-20 animate-pulse" style="animation-delay: 1s;" />
+  </div>
+
+<div class="container-custom relative z-10">
+  <!-- Trust Badges -->
+  <div class="flex justify-center mt-6 mb-8 md:mt-0 md:mb-12">
+    <div class="flex items-center gap-2 sm:gap-3 flex-nowrap">
+
+      <!-- Pill 1 -->
+<div
+  class="inline-flex items-center justify-center
+         py-2
+         text-[13px] font-normal
+         rounded-pill bg-white/10 backdrop-blur-sm
+         border border-white/20 text-white/90
+         whitespace-nowrap">
+
+  <!-- LEFT DOT -->
+  <span class="ml-3 w-2 h-2 bg-accent rounded-full"></span>
+
+  <!-- TEXT GROUP -->
+  <span class="mx-2 flex items-center gap-2">
+    <span>Trusted by 15,000+ Students</span>
+    </span>
+
+    <span class="ml-3 w-2 h-2 bg-accent rounded-full"></span>
+  <span class="mx-2 flex items-center gap-2">
+    <span>10 Years of Excellence</span>
+   </span>
+
+</div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Hero Content -->
+    <div class="max-w-4xl text-left md:pl-[28px]">
+
+      <!-- Main Heading -->
+      <h1 class="text-[24px] md:text-hero font-bold text-white
+     mt-0 md:mt-6
+     mb-6 md:mb-6
+     leading-tight
+     text-center md:text-left">
+
+
+        Transform Your Career With<br class="hidden md:block" />
+        Industry-Ready <span class="relative inline-block text-accent">
+          Tech Skills
+          <span class="absolute left-0 -bottom-2 w-full h-1 bg-accent"></span>
+        </span>
+      </h1>
+
+      <!-- Subheading -->
+<p
+  class="text-[16px] text-white/80 mb-8 md:mb-8 max-w-3xl
+         text-center md:text-left
+         px-4 md:px-0
+         mx-auto md:mx-0">
+        Master Data Science, Full Stack Development, Cloud & DevOps, or Digital Marketing through hands-on training, build a professional portfolio, and land your dream job.
+      </p>
+
+
+<!-- CTA Buttons -->
+<div class="
+  flex
+  flex-row
+  md:flex-row
+  gap-3
+  mb-10 md:mb-10
+  items-center
+  justify-center
+  md:justify-start
+">
+
+  <!-- PRIMARY CTA -->
+  <a href="/courses"
+     class="
+       btn-primary
+
+       h-[40px] px-4 text-[16px] w-auto shrink-0
+       md:h-[48px] md:px-6 md:w-auto
+
+       flex items-center justify-center gap-2
+     ">
+    <span>Explore Courses</span>
+    <img src="/static/icons/arrow-right.svg" alt="" class="w-4 h-4" />
+  </a>
+
+  <!-- SECONDARY CTA -->
+  <a href="/counselling"
+     class="
+       btn-secondary
+
+       h-[40px] px-4 text-[16px] w-auto shrink-0
+       md:h-[48px] md:px-6 md:w-auto
+
+       flex items-center justify-center
+     ">
+    Get Free Counselling
+  </a>
+
+</div>
+
+
+      <!-- Stats Row -->
+<div class="flex flex-col md:flex-row gap-4 md:gap-8 items-center text-white/90 mb-10 md:mb-0">
+
+  <div class="flex items-center gap-2">
+    <img src="/static/icons/award-icon.svg" alt="" class="w-5 h-5" />
+    <span class="text-sm md:text-body font-medium">Industry Certified</span>
+  </div>
+
+  <div class="flex items-center gap-2">
+    <img src="/static/icons/star-icon.svg" alt="" class="w-5 h-5" />
+    <span class="text-sm md:text-body font-medium">4.8/5 Rating</span>
+  </div>
+
+  <div class="flex items-center gap-2">
+    <img src="/static/icons/users-icon.svg" alt="" class="w-5 h-5" />
+    <span class="text-sm md:text-body font-medium">15,000+ Alumni</span>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+ <!-- Wave Separator -->
+<div
+  class="
+    absolute
+    bottom-0
+    left-0
+    w-full
+    overflow-hidden
+    pointer-events-none
+    select-none
+    z-0
+  "
+>
+  <!-- DESKTOP WAVE -->
+  <img
+    src="/static/images/hero-wave-desktop.svg"
+    alt=""
+    class="
+      hidden sm:block
+      w-full
+      h-full
+      object-fill
+    "
+  />
+
+  <!-- MOBILE WAVE -->
+  <img
+    src="/static/images/hero-wave-mobile.svg"
+    alt=""
+    class="
+      block sm:hidden
+      w-full
+      h-full
+      object-fill
+    "
+  />
+</div>
+
+
+</section>
+
+<style>
+  @media (max-width: 640px) {
+
+  .hero-cta {
+    flex-direction: row;     /* override column */
+    gap: 12px;
+  }
+
+  .hero-cta a {
+    height: 44px;            /* iOS standard */
+    padding: 0 14px;
+    font-size: 14px;
+    border-radius: 14px;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-cta .btn-primary {
+    padding: 0 16px;
+  }
+
+  .hero-cta .btn-secondary {
+    padding: 0 14px;
+    border-width: 1.5px;     /* lighter feel */
+  }
+}
+
+/* ===== CTA POLISH ===== */
+.btn-primary,
+.btn-secondary {
+  transition:
+    transform 0.18s cubic-bezier(.4,0,.2,1),
+    box-shadow 0.18s cubic-bezier(.4,0,.2,1),
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+  will-change: transform;
+}
+
+/* Desktop hover (lift) */
+@media (hover: hover) {
+  .btn-primary:hover,
+  .btn-secondary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+  }
+}
+
+/* Tap / click (mobile + desktop) */
+.btn-primary:active,
+.btn-secondary:active {
+  transform: scale(0.97);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
+/* Keyboard focus (clean, not ugly) */
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px rgba(108,92,231,0.35),
+    0 10px 28px rgba(0,0,0,0.25);
+}
+
+/* Secondary CTA hover contrast */
+@media (hover: hover) {
+  .btn-secondary:hover {
+    background-color: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.9);
+  }
+}
+
+
+</style>

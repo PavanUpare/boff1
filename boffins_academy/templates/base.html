@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Boffins Academy</title>
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="/static/css/output.css" rel="stylesheet">
+  <link href="/static/css/chat-glass.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+
+</head>
+
+<body class="font-['Manrope'] text-gray-900 antialiased min-h-screen flex flex-col">
+
+  {% include "components/navbar.html" %}
+
+  <!-- PAGE CONTENT -->
+  <main
+  id="page"
+  class="flex-1 overflow-x-hidden bg-white relative"
+>
+    {% block page_heading %}{% endblock %}
+    {% block content %}{% endblock %}
+
+  </main>
+
+  {% include "components/footer.html" %}
+
+
+<!-- ============================= -->
+<!-- MOBILE CHAT NOTCH (GENIE) -->
+<!-- ============================= -->
+<!-- <div id="chat-root" class="fixed inset-0 z-[9999] pointer-events-none">
+
+
+  
+  <div
+    id="chat-backdrop"
+    class="
+      absolute inset-0
+      bg-black/10
+      opacity-0
+      transition-opacity duration-300
+      pointer-events-none
+    "
+  ></div>
+
+
+  <button
+    id="chat-notch"
+    class="
+      pointer-events-auto
+      fixed
+      bottom-4
+      left-1/2 -translate-x-1/2
+      sm:left-auto sm:right-4 sm:translate-x-0
+
+      flex items-center gap-2
+      px-4 py-3
+      rounded-full
+      bg-[#2A1F3D]/90
+      backdrop-blur-md
+      text-white
+      shadow-lg
+      transition-all duration-300 ease-out
+    "
+    aria-label="Open chat"
+  >
+    <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+    <span class="text-sm font-medium">Chat</span>
+  </button>
+
+
+<div
+  id="chat-panel"
+  class="
+    pointer-events-auto
+    fixed
+    bottom-4
+    left-1/2 -translate-x-1/2
+    sm:left-auto sm:right-4 sm:translate-x-0
+
+    w-[92%] sm:w-[360px]
+    h-[50vh] sm:h-[420px]
+
+    rounded-2xl
+
+    shadow-2xl
+    flex flex-col
+
+    opacity-0
+    scale-75
+    translate-y-6
+    origin-bottom
+
+    transition-all duration-300 ease-[cubic-bezier(.4,0,.2,1)]
+    pointer-events-none
+  "
+>
+
+
+ 
+  <div class="flex items-center justify-between px-4 py-3">
+    <div class="font-semibold text-[#2A1F3D] text-sm">
+      Boffins Assistant
+    </div>
+    <button
+      id="chat-close"
+      class="text-gray-600 text-lg"
+      aria-label="Close chat"
+    >
+      ✕
+    </button>
+  </div>
+
+
+  <div
+    id="chat-messages"
+    class="flex-1 overflow-y-auto px-4 py-3 space-y-3 text-sm"
+  >
+    <div class="max-w-[85%] rounded-xl px-3 py-2">
+      👋 Hi! How can I help you today?
+    </div>
+  </div>
+
+
+  <div class="px-3 py-2">
+    <div class="flex items-center gap-2">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Type a message…"
+        class="
+          flex-1
+          rounded-xl
+          bg-white/80
+          px-3 py-2
+          text-sm
+          focus:outline-none
+          focus:ring-2 focus:ring-[#6C5CE7]
+        "
+      />
+      <button
+  id="chat-mic"
+  type="button"
+  aria-label="Voice input"
+  class="
+    px-3 py-2
+    rounded-xl
+    bg-white/60
+    text-[#2A1F3D]
+    hover:bg-white/80
+    flex items-center justify-center
+  "
+>
+  <svg
+    id="mic-icon"
+    xmlns="http://www.w3.org/2000/svg"
+    class="w-4 h-4"
+    fill="none"
+    viewBox="0 0 24 24"
+    stroke="currentColor"
+    stroke-width="2"
+  >
+    <path stroke-linecap="round" stroke-linejoin="round"
+      d="M12 1v11m0 0a3 3 0 003-3V4a3 3 0 00-6 0v5a3 3 0 003 3zm5 0a5 5 0 01-10 0m10 0v2a5 5 0 01-10 0v-2m5 2v4"
+    />
+  </svg>
+</button>
+
+      <button
+        id="chat-send"
+        class="
+          px-4 py-2
+          rounded-xl
+          bg-[#6C5CE7]
+          text-white text-sm font-medium
+        "
+      >
+        Send
+      </button>
+    </div>
+  </div> -->
+
+</div>
+<script src="/static/js/chat/chat-intents.js"></script>
+<script src="/static/js/chat/chat-ui.js"></script>
+<script src="/static/js/chat/chat-api.js"></script>
+<script src="/static/js/chat/chat-commands.js"></script>
+<script src="/static/js/chat/chat-toggle.js"></script>
+<script src="/static/js/chat/chat-voice.js"></script>
+
+<script src="/static/js/reveals.js"></script>
+
+
+</body>
+</html>
